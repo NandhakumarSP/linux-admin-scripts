@@ -1,0 +1,23 @@
+# Local config / credential files (never commit real ones)
+*.local
+*.secret
+secrets.*
+*.env
+
+# Downloaded artifacts the scripts pull at runtime
+*.deb
+*.tar.gz
+zabbix-release.deb
+nagioscore.tar.gz
+nagios-plugins.tar.gz
+
+# Logs / output
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
